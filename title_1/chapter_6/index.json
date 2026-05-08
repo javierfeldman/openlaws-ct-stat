@@ -1,0 +1,117 @@
+{
+  "path": "title_1.chapter_6",
+  "identifier": "6",
+  "name": "Uniform Acknowledgment Act",
+  "display_name": "Chapter 6: Uniform Acknowledgment Act",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.\n*Cited. 176 C. 17.",
+  "current_as_of": "2026-05-07",
+  "section_count": 15,
+  "children": [
+    {
+      "path": "title_1.chapter_6.section_1_28",
+      "identifier": "1-28",
+      "display_name": "Section 1-28: Permissible forms of acknowledgment",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_29",
+      "identifier": "1-29",
+      "display_name": "Section 1-29: Acknowledgments within state",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_30",
+      "identifier": "1-30",
+      "display_name": "Section 1-30: Acknowledgments in other states, territories or possessions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_31",
+      "identifier": "1-31",
+      "display_name": "Section 1-31: Acknowledgments without United States",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_31a",
+      "identifier": "1-31a",
+      "display_name": "Section 1-31a: Acknowledgments by attorney outside state. Exception",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_32",
+      "identifier": "1-32",
+      "display_name": "Section 1-32: Identification of person making acknowledgment",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_33",
+      "identifier": "1-33",
+      "display_name": "Section 1-33: Married women",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_34",
+      "identifier": "1-34",
+      "display_name": "Section 1-34: Certificate of officer",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_35",
+      "identifier": "1-35",
+      "display_name": "Section 1-35: Identification of acknowledging officer",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_36",
+      "identifier": "1-36",
+      "display_name": "Section 1-36: Authentication",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_37",
+      "identifier": "1-37",
+      "display_name": "Section 1-37: Acknowledgment in compliance with law of other jurisdiction. Exception",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_38",
+      "identifier": "1-38",
+      "display_name": "Section 1-38: Acknowledgment of person in armed forces",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_39",
+      "identifier": "1-39",
+      "display_name": "Section 1-39: Prior acknowledgments unaffected",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_40",
+      "identifier": "1-40",
+      "display_name": "Section 1-40: Interpretation of chapter",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_6.section_1_41",
+      "identifier": "1-41",
+      "display_name": "Section 1-41: Short title: Uniform Acknowledgment Act",
+      "is_repealed": false,
+      "is_reserved": false
+    }
+  ]
+}

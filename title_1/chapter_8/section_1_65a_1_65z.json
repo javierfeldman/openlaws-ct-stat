@@ -1,0 +1,15 @@
+{
+  "path": "title_1.chapter_8.section_1_65a_1_65z",
+  "identifier": "1-65a",
+  "name": "Reserved",
+  "display_name": "Section 1-65a through 1-65z: Reserved",
+  "division_type": "section",
+  "is_repealed": false,
+  "is_reserved": true,
+  "html_content": "<p> Reserved for future use.</p>\n<p>Note: Chapter 8a is also reserved for future use.</p>",
+  "plaintext_content": "Reserved for future use. Note: Chapter 8a is also reserved for future use.",
+  "annotations": null,
+  "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_8/section_1_65a_1_65z",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_008.htm#secs_1_65a_to_1_65z",
+  "current_as_of": "2026-05-07"
+}

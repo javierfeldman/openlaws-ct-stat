@@ -1,0 +1,54 @@
+{
+  "path": "title_1.chapter_11a",
+  "identifier": "11a",
+  "name": "Pension Revocation or Reduction for Public Officials and State or Municipal Employees",
+  "display_name": "Chapter 11a: Pension Revocation or Reduction for Public Officials and State or Municipal Employees",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 6,
+  "children": [
+    {
+      "path": "title_1.chapter_11a.section_1_110",
+      "identifier": "1-110",
+      "display_name": "Section 1-110: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_11a.section_1_110a",
+      "identifier": "1-110a",
+      "display_name": "Section 1-110a: Pension revocation or reduction for public officials and state or municipal employees convicted of crimes related to state or municipal office. Factors. Voluntary provision of information. Innocent spouse, dependents and beneficiaries. Notification to Attorney General. Severability of provisions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_11a.section_1_110b",
+      "identifier": "1-110b",
+      "display_name": "Section 1-110b: Return of contributions. Exceptions. Qualified domestic relations orders. Effect on state or municipal government retirement plans",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_11a.section_1_110c",
+      "identifier": "1-110c",
+      "display_name": "Section 1-110c: Determination re effect on collective bargaining agreement",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_11a.section_1_110d",
+      "identifier": "1-110d",
+      "display_name": "Section 1-110d: Collective bargaining agreements and provisions re pension revocation or reduction",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_11a.section_1_110e_1_119",
+      "identifier": "1-110e",
+      "display_name": "Section 1-110e through 1-119: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

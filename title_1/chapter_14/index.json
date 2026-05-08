@@ -1,0 +1,257 @@
+{
+  "path": "title_1.chapter_14",
+  "identifier": "14",
+  "name": "Freedom of Information Act",
+  "display_name": "Chapter 14: Freedom of Information Act",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.\n*See Sec. 11-8(b) re appointment of Public Records Administrator.\nAnnotations to former chapter 3:\nWoodstock Academy deemed subject to provisions of Freedom of Information Act. 181 C. 544. Cited. 190 C. 235; 192 C. 234; Id., 310; Id., 581; 201 C. 421; 217 C. 322; 219 C. 685; 227 C. 641; 230 C. 441; 233 C. 28; 234 C. 704. Controversy before Freedom of Information Commission not moot; judgment of Appellate Court in Domestic Violence Services of Greater New Haven Inc. v. Freedom of Information Commission reversed and remanded to Appellate Court for further proceedings. 240 C. 1. Cited. Id., 824; Id., 835; 241 C. 310; 242 C. 79.\nCited. 18 CA 212; Id., 291; 35 CA 384; 36 CA 155; 39 CA 154; 41 CA 67; Id., 649; Id., 641; 42 CA 519; Id., 700; judgment reversed, see 240 C. 835; 44 CA 611; Id., 622; 45 CA 413.\nGathering of members of public agency to discuss or act on matter over which agency has supervision, control, jurisdiction or advisory power is a public meeting subject to the notice and record requirements of Secs. 1-7 to 1-21k. 36 CS 117. Cited. 39 CS 56; Id., 176; 40 CS 233; 43 CS 246; 44 CS 230.\nAnnotation to present chapter:\nRecords received by Department of Public Health from the National Practitioner Data Bank and the Healthcare Integrity and Protection Data Bank are not subject to disclosure under act, except as permitted under federal law. 311 C. 262.",
+  "current_as_of": "2026-05-07",
+  "section_count": 35,
+  "children": [
+    {
+      "path": "title_1.chapter_14.section_1_200",
+      "identifier": "1-200",
+      "display_name": "Section 1-200: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_201",
+      "identifier": "1-201",
+      "display_name": "Section 1-201: Division of Criminal Justice deemed not to be public agency, when",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_202",
+      "identifier": "1-202",
+      "display_name": "Section 1-202: Application of freedom of information provisions to agency committee composed entirely of individuals who are not members of the agency",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_203_1_204",
+      "identifier": "1-203",
+      "display_name": "Section 1-203 through 1-204: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_14.section_1_205",
+      "identifier": "1-205",
+      "display_name": "Section 1-205: Freedom of Information Commission",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_205a",
+      "identifier": "1-205a",
+      "display_name": "Section 1-205a: Recommended appropriations. Allotments",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_206",
+      "identifier": "1-206",
+      "display_name": "Section 1-206: Denial of access to public records or meetings. Appeals. Notice. Orders. Civil penalty. Violation that constitutes obstruction or misconduct. Petition for relief from vexatious requester. Service of process upon commission. Frivolous appeals. Appeal re state hazardous waste program records",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_207_1_209",
+      "identifier": "1-207",
+      "display_name": "Section 1-207 through 1-209: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_14.section_1_210",
+      "identifier": "1-210",
+      "display_name": "Section 1-210: Access to public records. Exempt records",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_211",
+      "identifier": "1-211",
+      "display_name": "Section 1-211: Disclosure of computer-stored public records. Contracts. Acquisition of system, equipment, software to store or retrieve nonexempt public records",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_212",
+      "identifier": "1-212",
+      "display_name": "Section 1-212: Copies and scanning of public records. Fees",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_213",
+      "identifier": "1-213",
+      "display_name": "Section 1-213: Agency administration. Disclosure of personnel, birth and tax records. Disclosure of voice mails by public agencies. Judicial records and proceedings",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_214",
+      "identifier": "1-214",
+      "display_name": "Section 1-214: Public employment contracts as public record. Agency response to request for disclosure of personnel or medical files. Objection to disclosure",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_214a",
+      "identifier": "1-214a",
+      "display_name": "Section 1-214a: Disclosure of public agency termination, suspension or separation agreement containing confidentiality provision",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_215",
+      "identifier": "1-215",
+      "display_name": "Section 1-215: Record of an arrest as public record. Prohibition on redaction. Exemptions. Disclosure of other law enforcement records. Notice to state's attorney. Applicability of section",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_215a",
+      "identifier": "1-215a",
+      "display_name": "Section 1-215a: Liability for disclosure of law enforcement records",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_216",
+      "identifier": "1-216",
+      "display_name": "Section 1-216: Review and destruction of records consisting of uncorroborated allegations of criminal activity",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_217",
+      "identifier": "1-217",
+      "display_name": "Section 1-217: Nondisclosure of residential addresses of certain individuals. Written request for nondisclosure. Redaction. Exceptions. Liability of public agency, public official or employee for violation. Hearing. Penalty",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_218",
+      "identifier": "1-218",
+      "display_name": "Section 1-218: Certain contracts for performance of governmental functions. Records and files subject to Freedom of Information Act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_219",
+      "identifier": "1-219",
+      "display_name": "Section 1-219: Veterans' military records",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_220_1_224",
+      "identifier": "1-220",
+      "display_name": "Section 1-220 through 1-224: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_14.section_1_225",
+      "identifier": "1-225",
+      "display_name": "Section 1-225: Meetings of government agencies to be public. Recording of votes. Schedule and agenda of certain meetings to be filed and posted on web sites. Notice of special meetings. Executive sessions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_225a",
+      "identifier": "1-225a",
+      "display_name": "Section 1-225a: Meetings of public agencies conducted by electronic equipment",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_226",
+      "identifier": "1-226",
+      "display_name": "Section 1-226: Recording, broadcasting or photographing meetings",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_227",
+      "identifier": "1-227",
+      "display_name": "Section 1-227: Provision of notice of meetings to persons filing written request. Fees",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_228",
+      "identifier": "1-228",
+      "display_name": "Section 1-228: Adjournment of meetings. Notice",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_229",
+      "identifier": "1-229",
+      "display_name": "Section 1-229: Continued hearings. Notice",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_230",
+      "identifier": "1-230",
+      "display_name": "Section 1-230: Regular meetings to be held pursuant to regulation, ordinance or resolution",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_231",
+      "identifier": "1-231",
+      "display_name": "Section 1-231: Executive sessions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_232",
+      "identifier": "1-232",
+      "display_name": "Section 1-232: Conduct of meetings",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_233_1_239",
+      "identifier": "1-233",
+      "display_name": "Section 1-233 through 1-239: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_14.section_1_240",
+      "identifier": "1-240",
+      "display_name": "Section 1-240: Penalties",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_241",
+      "identifier": "1-241",
+      "display_name": "Section 1-241: Injunctive relief from frivolous, unreasonable or harassing freedom of information appeals",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_242",
+      "identifier": "1-242",
+      "display_name": "Section 1-242: Actions involving provisions of the Freedom of Information Act. Notice of litigation to the Freedom of Information Commission. Intervention by commission",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_14.section_1_243_1_259",
+      "identifier": "1-243",
+      "display_name": "Section 1-243 through 1-259: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

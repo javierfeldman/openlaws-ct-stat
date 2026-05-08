@@ -1,0 +1,194 @@
+{
+  "path": "title_1.chapter_1",
+  "identifier": "1",
+  "name": "Construction of Statutes",
+  "display_name": "Chapter 1: Construction of Statutes",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 26,
+  "children": [
+    {
+      "path": "title_1.chapter_1.section_1_1",
+      "identifier": "1-1",
+      "display_name": "Section 1-1: Words and phrases. Construction of statutes",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1a",
+      "identifier": "1-1a",
+      "display_name": "Section 1-1a: Terms relating to security in personal property",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1b",
+      "identifier": "1-1b",
+      "display_name": "Section 1-1b: Payment by bank treasurer's or cashier's check in lieu of certified check",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1c",
+      "identifier": "1-1c",
+      "display_name": "Section 1-1c: “Elector” defined. “Special election warned and held or called for that purpose”, means “referendum”, when",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1d",
+      "identifier": "1-1d",
+      "display_name": "Section 1-1d: “Minor”, “infant”, “infancy”, “age of majority”, defined",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1e",
+      "identifier": "1-1e",
+      "display_name": "Section 1-1e: Savings clause",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1f",
+      "identifier": "1-1f",
+      "display_name": "Section 1-1f: “Blind”, “physically disabled”, defined",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1g",
+      "identifier": "1-1g",
+      "display_name": "Section 1-1g: “Intellectual disability” defined",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1h",
+      "identifier": "1-1h",
+      "display_name": "Section 1-1h: Identity cards",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1i",
+      "identifier": "1-1i",
+      "display_name": "Section 1-1i: Use of fees collected from issuance of identity cards",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1j",
+      "identifier": "1-1j",
+      "display_name": "Section 1-1j: Methods of payment for licenses, fees, costs or fines",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1k",
+      "identifier": "1-1k",
+      "display_name": "Section 1-1k: “Victim of crime”, “crime victim”, defined",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1l",
+      "identifier": "1-1l",
+      "display_name": "Section 1-1l: Holocaust victims' settlement payments excluded from income for purposes of needs-based programs",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1m",
+      "identifier": "1-1m",
+      "display_name": "Section 1-1m: Applicability of marriage terms",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1n",
+      "identifier": "1-1n",
+      "display_name": "Section 1-1n: “Gender identity or expression” defined",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1o_1_1s",
+      "identifier": "1-1o",
+      "display_name": "Section 1-1o through 1-1s: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_1.section_1_1t",
+      "identifier": "1-1t",
+      "display_name": "Section 1-1t: Method of payment of fees and delivery of correspondence or communications to agency or quasi-public agency. Advertisement of legal notices",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_2",
+      "identifier": "1-2",
+      "display_name": "Section 1-2: Legal notices",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_2a",
+      "identifier": "1-2a",
+      "display_name": "Section 1-2a: Construction of term “postmark”",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_2b",
+      "identifier": "1-2b",
+      "display_name": "Section 1-2b: Construction of term “certified mail, return receipt requested”",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_2c",
+      "identifier": "1-2c",
+      "display_name": "Section 1-2c: Construction of term “electronic mail”",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_2d_1_2y",
+      "identifier": "1-2d",
+      "display_name": "Section 1-2d through 1-2y: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_1.section_1_2z",
+      "identifier": "1-2z",
+      "display_name": "Section 1-2z: Plain meaning rule",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_3",
+      "identifier": "1-3",
+      "display_name": "Section 1-3: Validity of separate provisions of acts",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_3a",
+      "identifier": "1-3a",
+      "display_name": "Section 1-3a: License or permit fee due on Saturday, Sunday or holiday",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_1.section_1_3b",
+      "identifier": "1-3b",
+      "display_name": "Section 1-3b: Enforcement of subpoena powers",
+      "is_repealed": false,
+      "is_reserved": false
+    }
+  ]
+}

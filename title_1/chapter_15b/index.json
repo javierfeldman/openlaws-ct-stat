@@ -1,0 +1,96 @@
+{
+  "path": "title_1.chapter_15b",
+  "identifier": "15b",
+  "name": "Uniform Electronic Legal Material Act",
+  "display_name": "Chapter 15b: Uniform Electronic Legal Material Act",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 12,
+  "children": [
+    {
+      "path": "title_1.chapter_15b.section_1_330",
+      "identifier": "1-330",
+      "display_name": "Section 1-330: Short title: Uniform Electronic Legal Material Act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_331",
+      "identifier": "1-331",
+      "display_name": "Section 1-331: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_332",
+      "identifier": "1-332",
+      "display_name": "Section 1-332: Prospective application",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_333",
+      "identifier": "1-333",
+      "display_name": "Section 1-333: Designation of official record by official publisher",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_334",
+      "identifier": "1-334",
+      "display_name": "Section 1-334: Authentication of electronic record as official record by official publisher",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_335",
+      "identifier": "1-335",
+      "display_name": "Section 1-335: Presumptions re authenticity of legal material in an electronic record",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_336",
+      "identifier": "1-336",
+      "display_name": "Section 1-336: Preservation of legal material in an electronic record",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_337",
+      "identifier": "1-337",
+      "display_name": "Section 1-337: Public availability of legal material in an electronic record",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_338",
+      "identifier": "1-338",
+      "display_name": "Section 1-338: Implementation standards and practices",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_339",
+      "identifier": "1-339",
+      "display_name": "Section 1-339: Uniformity of application and construction",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_340",
+      "identifier": "1-340",
+      "display_name": "Section 1-340: Operation of Uniform Electronic Legal Material Act with respect to federal act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15b.section_1_341_1_349",
+      "identifier": "1-341",
+      "display_name": "Section 1-341 through 1-349: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

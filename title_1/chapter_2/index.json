@@ -1,0 +1,33 @@
+{
+  "path": "title_1.chapter_2",
+  "identifier": "2",
+  "name": "Legal Holidays and Standard of Time",
+  "display_name": "Chapter 2: Legal Holidays and Standard of Time",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 3,
+  "children": [
+    {
+      "path": "title_1.chapter_2.section_1_4",
+      "identifier": "1-4",
+      "display_name": "Section 1-4: Days designated as legal holidays",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_2.section_1_5",
+      "identifier": "1-5",
+      "display_name": "Section 1-5: Independence Day celebration",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_2.section_1_6",
+      "identifier": "1-6",
+      "display_name": "Section 1-6: Standard of time",
+      "is_repealed": false,
+      "is_reserved": false
+    }
+  ]
+}

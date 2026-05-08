@@ -1,0 +1,15 @@
+{
+  "path": "title_1.chapter_1.section_1_3",
+  "identifier": "1-3",
+  "name": "Validity of separate provisions of acts",
+  "display_name": "Section 1-3: Validity of separate provisions of acts",
+  "division_type": "section",
+  "is_repealed": false,
+  "is_reserved": false,
+  "html_content": "<p> If any provision of any act passed by the General Assembly or its application to any person or circumstances is held invalid, such invalidity shall not affect other provisions or applications of such act.</p>",
+  "plaintext_content": "If any provision of any act passed by the General Assembly or its application to any person or circumstances is held invalid, such invalidity shall not affect other provisions or applications of such act.",
+  "annotations": "(1949 Rev., S. 8893.)\nIf statute is partially invalid, valid part may stand if it and the invalid part are not so mutually connected and dependent as to indicate legislative intent that they are inseparable. 146 C. 78. To overcome presumption of separability it must be shown the portion declared invalid is so mutually connected and dependent on remainder as to indicate an intent they should stand or fall together, and to warrant belief the legislature would not have adopted remainder independently of invalid portion; similarly when application to distinct classes of persons is at issue. 171 C. 141. Cited. 191 C. 336; 199 C. 693; 201 C. 435; 215 C. 675.\nCited. 32 CA 656; judgment reversed in part, see 232 C. 345.\nCited. 30 CS 87.",
+  "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_1/section_1_3",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_001.htm#sec_1-3",
+  "current_as_of": "2026-05-07"
+}

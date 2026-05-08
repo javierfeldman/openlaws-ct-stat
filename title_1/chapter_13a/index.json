@@ -1,0 +1,40 @@
+{
+  "path": "title_1.chapter_13a",
+  "identifier": "13a",
+  "name": "Treatment of Federal Payments Under State or Local Programs",
+  "display_name": "Chapter 13a: Treatment of Federal Payments Under State or Local Programs",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 4,
+  "children": [
+    {
+      "path": "title_1.chapter_13a.section_1_141",
+      "identifier": "1-141",
+      "display_name": "Section 1-141: Treatment of payments made under Economic Stimulus Act of 2008 to applicants for or recipients of state or local benefits, services or tax relief",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_13a.section_1_141a",
+      "identifier": "1-141a",
+      "display_name": "Section 1-141a: Treatment of payments made under American Recovery and Reinvestment Act of 2009 to applicants for or recipients of state or local benefits, services or tax relief",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_13a.section_1_141b",
+      "identifier": "1-141b",
+      "display_name": "Section 1-141b: Treatment of payments made under Patient Protection and Affordable Care Act to applicants for or recipients of state or local benefits, services or tax relief",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_13a.section_1_142_1_199",
+      "identifier": "1-142",
+      "display_name": "Section 1-142 through 1-199: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

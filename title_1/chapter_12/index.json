@@ -1,0 +1,82 @@
+{
+  "path": "title_1.chapter_12",
+  "identifier": "12",
+  "name": "Quasi-Public Agencies",
+  "display_name": "Chapter 12: Quasi-Public Agencies",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 10,
+  "children": [
+    {
+      "path": "title_1.chapter_12.section_1_120",
+      "identifier": "1-120",
+      "display_name": "Section 1-120: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_121",
+      "identifier": "1-121",
+      "display_name": "Section 1-121: Notice prior to action on procedures. Adoption procedure. Emergency procedures",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_122",
+      "identifier": "1-122",
+      "display_name": "Section 1-122: Compliance audit",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_123",
+      "identifier": "1-123",
+      "display_name": "Section 1-123: Reports",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_124",
+      "identifier": "1-124",
+      "display_name": "Section 1-124: Treasurer's approval required for state contribution to or guarantee of bonds, notes, borrowed money. Determination of authority to moderate interest rate fluctuations",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_125",
+      "identifier": "1-125",
+      "display_name": "Section 1-125: Directors, officers and employees not personally liable. Indemnification",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_125a",
+      "identifier": "1-125a",
+      "display_name": "Section 1-125a: Prohibition against certain payments to resigning or retiring employees pursuant to settlement or nondisparagement agreement. Whistle-blowing",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_126",
+      "identifier": "1-126",
+      "display_name": "Section 1-126: Penalty for false statements",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_127",
+      "identifier": "1-127",
+      "display_name": "Section 1-127: Restriction on entities conducting financial audits",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_12.section_1_128_1_134",
+      "identifier": "1-128",
+      "display_name": "Section 1-128 through 1-134: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

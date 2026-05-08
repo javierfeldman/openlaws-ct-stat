@@ -1,0 +1,33 @@
+{
+  "path": "title_1.chapter_7a",
+  "identifier": "7a",
+  "name": "Durable Power of Attorney Bank Accounts",
+  "display_name": "Chapter 7a: Durable Power of Attorney Bank Accounts",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 3,
+  "children": [
+    {
+      "path": "title_1.chapter_7a.section_1_56a",
+      "identifier": "1-56a",
+      "display_name": "Section 1-56a: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_7a.section_1_56b",
+      "identifier": "1-56b",
+      "display_name": "Section 1-56b: Form. Authority. Liability of financial institution",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_7a.section_1_56c_1_56g",
+      "identifier": "1-56c",
+      "display_name": "Section 1-56c through 1-56g: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

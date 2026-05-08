@@ -1,0 +1,68 @@
+{
+  "path": "title_1.chapter_8b",
+  "identifier": "8b",
+  "name": "Uniform Unsworn Foreign Declarations Act",
+  "display_name": "Chapter 8b: Uniform Unsworn Foreign Declarations Act",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 8,
+  "children": [
+    {
+      "path": "title_1.chapter_8b.section_1_65aa",
+      "identifier": "1-65aa",
+      "display_name": "Section 1-65aa: Short title: Uniform Unsworn Foreign Declarations Act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65bb",
+      "identifier": "1-65bb",
+      "display_name": "Section 1-65bb: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65cc",
+      "identifier": "1-65cc",
+      "display_name": "Section 1-65cc: Applicability",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65dd",
+      "identifier": "1-65dd",
+      "display_name": "Section 1-65dd: Effect of unsworn declaration",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65ee",
+      "identifier": "1-65ee",
+      "display_name": "Section 1-65ee: Required medium for unsworn declaration",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65ff",
+      "identifier": "1-65ff",
+      "display_name": "Section 1-65ff: Form of unsworn declaration",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65gg",
+      "identifier": "1-65gg",
+      "display_name": "Section 1-65gg: Uniformity of application and construction",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_8b.section_1_65hh",
+      "identifier": "1-65hh",
+      "display_name": "Section 1-65hh: Relation of act to Electronic Signatures in Global and National Commerce Act",
+      "is_repealed": false,
+      "is_reserved": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "path": "title_1.chapter_15b.section_1_336",
+  "identifier": "1-336",
+  "name": "Preservation of legal material in an electronic record",
+  "display_name": "Section 1-336: Preservation of legal material in an electronic record",
+  "division_type": "section",
+  "is_repealed": false,
+  "is_reserved": false,
+  "html_content": "<p> (a) An official publisher of legal material in an electronic record that is or was designated as official under section <a href=\"chap_015b.htm#sec_1-333\">1-333</a> shall provide for the preservation and security of the record in an electronic form or a form that is not electronic.</p>\n<p>(b) If legal material is preserved in an electronic record under subsection (a) of this section, the official publisher shall: (1) Ensure the integrity of the electronic record; (2) provide for backup and disaster recovery of the electronic record; and (3) ensure the continuing usability of the legal material.</p>",
+  "plaintext_content": "(a) An official publisher of legal material in an electronic record that is or was designated as official under section 1-333 shall provide for the preservation and security of the record in an electronic form or a form that is not electronic. (b) If legal material is preserved in an electronic record under subsection (a) of this section, the official publisher shall: (1) Ensure the integrity of the electronic record; (2) provide for backup and disaster recovery of the electronic record; and (3) ensure the continuing usability of the legal material.",
+  "annotations": "(P.A. 13-17, S. 7.)\nHistory: P.A. 13-17 effective October 1, 2014.",
+  "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_15b/section_1_336",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_015b.htm#sec_1-336",
+  "current_as_of": "2026-05-07"
+}

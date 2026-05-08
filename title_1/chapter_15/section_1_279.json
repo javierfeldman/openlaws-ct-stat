@@ -1,0 +1,15 @@
+{
+  "path": "title_1.chapter_15.section_1_279",
+  "identifier": "1-279",
+  "name": "Automated transaction",
+  "display_name": "Section 1-279: Automated transaction",
+  "division_type": "section",
+  "is_repealed": false,
+  "is_reserved": false,
+  "html_content": "<p> In an automated transaction, the following rules apply:</p>\n<p>(1) A contract may be formed by the interaction of electronic agents of the parties, even if no individual was aware of or reviewed the electronic agents' actions or the resulting terms and agreements.</p>\n<p>(2) A contract may be formed by the interaction of an electronic agent and an individual, acting on the individual's own behalf or for another person, including by an interaction in which the individual performs actions that the individual is free to refuse to perform and which the individual knows or has reason to know will cause the electronic agent to complete the transaction or performance.</p>\n<p>(3) The terms of the contract are determined by the substantive law applicable to the contract.</p>",
+  "plaintext_content": "In an automated transaction, the following rules apply: (1) A contract may be formed by the interaction of electronic agents of the parties, even if no individual was aware of or reviewed the electronic agents' actions or the resulting terms and agreements. (2) A contract may be formed by the interaction of an electronic agent and an individual, acting on the individual's own behalf or for another person, including by an interaction in which the individual performs actions that the individual is free to refuse to perform and which the individual knows or has reason to know will cause the electronic agent to complete the transaction or performance. (3) The terms of the contract are determined by the substantive law applicable to the contract.",
+  "annotations": "(P.A. 02-68, S. 14.)",
+  "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_15/section_1_279",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_015.htm#sec_1-279",
+  "current_as_of": "2026-05-07"
+}

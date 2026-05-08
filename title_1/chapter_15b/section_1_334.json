@@ -1,0 +1,15 @@
+{
+  "path": "title_1.chapter_15b.section_1_334",
+  "identifier": "1-334",
+  "name": "Authentication of electronic record as official record by official publisher",
+  "display_name": "Section 1-334: Authentication of electronic record as official record by official publisher",
+  "division_type": "section",
+  "is_repealed": false,
+  "is_reserved": false,
+  "html_content": "<p> An official publisher of legal material in an electronic record that is designated as official under section <a href=\"chap_015b.htm#sec_1-333\">1-333</a> shall authenticate the electronic record. To authenticate an electronic record, the official publisher shall provide a method for a user to determine that the electronic record received by the user from the official publisher is unaltered from the official record published by the official publisher.</p>",
+  "plaintext_content": "An official publisher of legal material in an electronic record that is designated as official under section 1-333 shall authenticate the electronic record. To authenticate an electronic record, the official publisher shall provide a method for a user to determine that the electronic record received by the user from the official publisher is unaltered from the official record published by the official publisher.",
+  "annotations": "(P.A. 13-17, S. 5.)\nHistory: P.A. 13-17 effective October 1, 2014.",
+  "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_15b/section_1_334",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_015b.htm#sec_1-334",
+  "current_as_of": "2026-05-07"
+}

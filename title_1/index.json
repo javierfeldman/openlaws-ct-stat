@@ -1,0 +1,136 @@
+{
+  "path": "title_1",
+  "identifier": "1",
+  "name": "Provisions of General Application",
+  "display_name": "Title 1: Provisions of General Application",
+  "division_type": "title",
+  "current_as_of": "2026-05-07",
+  "chapter_count": 25,
+  "children": [
+    {
+      "path": "title_1.chapter_1",
+      "identifier": "1",
+      "display_name": "Chapter 1: Construction of Statutes"
+    },
+    {
+      "path": "title_1.chapter_2",
+      "identifier": "2",
+      "display_name": "Chapter 2: Legal Holidays and Standard of Time"
+    },
+    {
+      "path": "title_1.chapter_3",
+      "identifier": "3",
+      "display_name": "Chapter 3: Public Records: General Provisions"
+    },
+    {
+      "path": "title_1.chapter_4",
+      "identifier": "4",
+      "display_name": "Chapter 4: Oaths"
+    },
+    {
+      "path": "title_1.chapter_5",
+      "identifier": "5",
+      "display_name": "Chapter 5: Bonds"
+    },
+    {
+      "path": "title_1.chapter_6",
+      "identifier": "6",
+      "display_name": "Chapter 6: Uniform Acknowledgment Act"
+    },
+    {
+      "path": "title_1.chapter_7",
+      "identifier": "7",
+      "display_name": "Chapter 7: Statutory Short Form Power of Attorney"
+    },
+    {
+      "path": "title_1.chapter_7a",
+      "identifier": "7a",
+      "display_name": "Chapter 7a: Durable Power of Attorney Bank Accounts"
+    },
+    {
+      "path": "title_1.chapter_7b",
+      "identifier": "7b",
+      "display_name": "Chapter 7b: Springing Power of Attorney"
+    },
+    {
+      "path": "title_1.chapter_7c",
+      "identifier": "7c",
+      "display_name": "Chapter 7c: Designation of Person for Decision-Making and Certain Rights and Obligations"
+    },
+    {
+      "path": "title_1.chapter_8",
+      "identifier": "8",
+      "display_name": "Chapter 8: Uniform Recognition of Acknowledgments Act"
+    },
+    {
+      "path": "title_1.chapter_8b",
+      "identifier": "8b",
+      "display_name": "Chapter 8b: Uniform Unsworn Foreign Declarations Act"
+    },
+    {
+      "path": "title_1.chapter_9",
+      "identifier": "9",
+      "display_name": "Chapter 9: Code of Ethics"
+    },
+    {
+      "path": "title_1.chapter_10",
+      "identifier": "10",
+      "display_name": "Chapter 10: Codes of Ethics"
+    },
+    {
+      "path": "title_1.chapter_11",
+      "identifier": "11",
+      "display_name": "Chapter 11: Unlawful Conduct with Respect to Legislative Action"
+    },
+    {
+      "path": "title_1.chapter_11a",
+      "identifier": "11a",
+      "display_name": "Chapter 11a: Pension Revocation or Reduction for Public Officials and State or Municipal Employees"
+    },
+    {
+      "path": "title_1.chapter_12",
+      "identifier": "12",
+      "display_name": "Chapter 12: Quasi-Public Agencies"
+    },
+    {
+      "path": "title_1.chapter_13",
+      "identifier": "13",
+      "display_name": "Chapter 13: Connecticut Institute for Municipal Studies"
+    },
+    {
+      "path": "title_1.chapter_13a",
+      "identifier": "13a",
+      "display_name": "Chapter 13a: Treatment of Federal Payments Under State or Local Programs"
+    },
+    {
+      "path": "title_1.chapter_14",
+      "identifier": "14",
+      "display_name": "Chapter 14: Freedom of Information Act"
+    },
+    {
+      "path": "title_1.chapter_15",
+      "identifier": "15",
+      "display_name": "Chapter 15: Connecticut Uniform Electronic Transactions Act"
+    },
+    {
+      "path": "title_1.chapter_15a",
+      "identifier": "15a",
+      "display_name": "Chapter 15a: Office of Governmental Accountability"
+    },
+    {
+      "path": "title_1.chapter_15b",
+      "identifier": "15b",
+      "display_name": "Chapter 15b: Uniform Electronic Legal Material Act"
+    },
+    {
+      "path": "title_1.chapter_15c",
+      "identifier": "15c",
+      "display_name": "Chapter 15c: Connecticut Uniform Power of Attorney Act and Connecticut Uniform Recognition of Substitute Decision-Making Documents Act"
+    },
+    {
+      "path": "title_1.chapter_15e",
+      "identifier": "15e",
+      "display_name": "Chapter 15e: Miscellaneous Provisions"
+    }
+  ]
+}

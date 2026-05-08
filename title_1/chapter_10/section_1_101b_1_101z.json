@@ -1,0 +1,15 @@
+{
+  "path": "title_1.chapter_10.section_1_101b_1_101z",
+  "identifier": "1-101b",
+  "name": "Reserved",
+  "display_name": "Section 1-101b through 1-101z: Reserved",
+  "division_type": "section",
+  "is_repealed": false,
+  "is_reserved": true,
+  "html_content": "<p> Reserved for future use.</p>\n<h3 class=\"part-no\">PART III</h3>\n<h3 class=\"part-name\">LOBBYING: MISCELLANEOUS PROVISIONS</h3>",
+  "plaintext_content": "Reserved for future use. PART III LOBBYING: MISCELLANEOUS PROVISIONS",
+  "annotations": null,
+  "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_10/section_1_101b_1_101z",
+  "source_url": "https://www.cga.ct.gov/current/pub/chap_010.htm#secs_1_101b_to_1_101z",
+  "current_as_of": "2026-05-07"
+}

@@ -1,0 +1,411 @@
+{
+  "path": "title_1.chapter_15c",
+  "identifier": "15c",
+  "name": "Connecticut Uniform Power of Attorney Act and Connecticut Uniform Recognition of Substitute Decision-Making Documents Act",
+  "display_name": "Chapter 15c: Connecticut Uniform Power of Attorney Act and Connecticut Uniform Recognition of Substitute Decision-Making Documents Act",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
+  "current_as_of": "2026-05-07",
+  "section_count": 57,
+  "children": [
+    {
+      "path": "title_1.chapter_15c.section_1_350",
+      "identifier": "1-350",
+      "display_name": "Section 1-350: Short title: Connecticut Uniform Power of Attorney Act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350a",
+      "identifier": "1-350a",
+      "display_name": "Section 1-350a: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350b",
+      "identifier": "1-350b",
+      "display_name": "Section 1-350b: Applicability",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350c",
+      "identifier": "1-350c",
+      "display_name": "Section 1-350c: Power of attorney is durable",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350d",
+      "identifier": "1-350d",
+      "display_name": "Section 1-350d: Execution of power of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350e",
+      "identifier": "1-350e",
+      "display_name": "Section 1-350e: Validity of power of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350f",
+      "identifier": "1-350f",
+      "display_name": "Section 1-350f: Meaning and effect of power of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350g",
+      "identifier": "1-350g",
+      "display_name": "Section 1-350g: Nomination of conservator in power of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350h",
+      "identifier": "1-350h",
+      "display_name": "Section 1-350h: When power of attorney effective",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350i",
+      "identifier": "1-350i",
+      "display_name": "Section 1-350i: Termination of power of attorney or agent's authority",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350j",
+      "identifier": "1-350j",
+      "display_name": "Section 1-350j: Coagents and successor agents",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350k",
+      "identifier": "1-350k",
+      "display_name": "Section 1-350k: Reimbursement and compensation of agent",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350l",
+      "identifier": "1-350l",
+      "display_name": "Section 1-350l: Agent's acceptance",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350m",
+      "identifier": "1-350m",
+      "display_name": "Section 1-350m: Agent's duties",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350n",
+      "identifier": "1-350n",
+      "display_name": "Section 1-350n: Exoneration of agent",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350o",
+      "identifier": "1-350o",
+      "display_name": "Section 1-350o: Judicial relief",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350p",
+      "identifier": "1-350p",
+      "display_name": "Section 1-350p: Agent's liability",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350q",
+      "identifier": "1-350q",
+      "display_name": "Section 1-350q: Agent's resignation. Notice",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350r",
+      "identifier": "1-350r",
+      "display_name": "Section 1-350r: Acceptance of and reliance upon acknowledged power of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350s",
+      "identifier": "1-350s",
+      "display_name": "Section 1-350s: Liability for refusal to accept acknowledged power of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350t",
+      "identifier": "1-350t",
+      "display_name": "Section 1-350t: Principles of law and equity",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350u",
+      "identifier": "1-350u",
+      "display_name": "Section 1-350u: Laws applicable to financial institutions or other entities",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_350v",
+      "identifier": "1-350v",
+      "display_name": "Section 1-350v: Remedies under other law",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351",
+      "identifier": "1-351",
+      "display_name": "Section 1-351: Authority that requires specific grant. Grant of general authority",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351a",
+      "identifier": "1-351a",
+      "display_name": "Section 1-351a: Incorporation of authority",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351b",
+      "identifier": "1-351b",
+      "display_name": "Section 1-351b: Construction of authority, generally",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351c",
+      "identifier": "1-351c",
+      "display_name": "Section 1-351c: General authority with respect to real property",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351d",
+      "identifier": "1-351d",
+      "display_name": "Section 1-351d: General authority with respect to tangible personal property",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351e",
+      "identifier": "1-351e",
+      "display_name": "Section 1-351e: General authority with respect to stocks and bonds",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351f",
+      "identifier": "1-351f",
+      "display_name": "Section 1-351f: General authority with respect to commodities and options",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351g",
+      "identifier": "1-351g",
+      "display_name": "Section 1-351g: General authority with respect to banks and other financial institutions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351h",
+      "identifier": "1-351h",
+      "display_name": "Section 1-351h: General authority with respect to operation of entity or business",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351i",
+      "identifier": "1-351i",
+      "display_name": "Section 1-351i: General authority with respect to insurance and annuities",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351j",
+      "identifier": "1-351j",
+      "display_name": "Section 1-351j: General authority with respect to estates, trusts and other beneficial interests",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351k",
+      "identifier": "1-351k",
+      "display_name": "Section 1-351k: General authority with respect to claims and litigation",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351l",
+      "identifier": "1-351l",
+      "display_name": "Section 1-351l: General authority with respect to personal and family maintenance",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351m",
+      "identifier": "1-351m",
+      "display_name": "Section 1-351m: General authority with respect to benefits from governmental programs or civil or military service",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351n",
+      "identifier": "1-351n",
+      "display_name": "Section 1-351n: General authority with respect to retirement plans",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351o",
+      "identifier": "1-351o",
+      "display_name": "Section 1-351o: General authority with respect to taxes",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_351p",
+      "identifier": "1-351p",
+      "display_name": "Section 1-351p: General authority with respect to gifts",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_352",
+      "identifier": "1-352",
+      "display_name": "Section 1-352: Power of attorney short form, long form and optional information form",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_352a",
+      "identifier": "1-352a",
+      "display_name": "Section 1-352a: Agent's certification",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_353",
+      "identifier": "1-353",
+      "display_name": "Section 1-353: Uniformity of application and construction",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_353a",
+      "identifier": "1-353a",
+      "display_name": "Section 1-353a: Relation to Electronic Signatures in Global and National Commerce Act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_353b",
+      "identifier": "1-353b",
+      "display_name": "Section 1-353b: Effect on existing powers of attorney",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_354_1_359",
+      "identifier": "1-354",
+      "display_name": "Section 1-354 through 1-359: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_360",
+      "identifier": "1-360",
+      "display_name": "Section 1-360: Short title: Connecticut Uniform Recognition of Substitute Decision-Making Documents Act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_361",
+      "identifier": "1-361",
+      "display_name": "Section 1-361: Definitions",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_362",
+      "identifier": "1-362",
+      "display_name": "Section 1-362: Validity of substitute decision-making document",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_363",
+      "identifier": "1-363",
+      "display_name": "Section 1-363: Meaning and effect of substitute decision-making document",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_364",
+      "identifier": "1-364",
+      "display_name": "Section 1-364: Reliance on substitute decision-making document",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_365",
+      "identifier": "1-365",
+      "display_name": "Section 1-365: Obligation to accept substitute decision-making document",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_366",
+      "identifier": "1-366",
+      "display_name": "Section 1-366: Remedies under other law",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_367",
+      "identifier": "1-367",
+      "display_name": "Section 1-367: Uniformity of application and construction",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_368",
+      "identifier": "1-368",
+      "display_name": "Section 1-368: Operation of Connecticut Uniform Recognition of Substitute Decision-Making Documents Act with respect to federal act",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_369",
+      "identifier": "1-369",
+      "display_name": "Section 1-369: Applicability",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_15c.section_1_370_1_499",
+      "identifier": "1-370",
+      "display_name": "Section 1-370 through 1-499: Reserved",
+      "is_repealed": false,
+      "is_reserved": true
+    }
+  ]
+}

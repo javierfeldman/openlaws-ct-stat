@@ -1,0 +1,47 @@
+{
+  "path": "title_1.chapter_4",
+  "identifier": "4",
+  "name": "Oaths",
+  "display_name": "Chapter 4: Oaths",
+  "division_type": "chapter",
+  "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.\n*Cited. 176 C. 17; 180 C. 345.\nIt must be presumed that where the legislature prescribes that an acknowledgment be under oath, the oath should be administered in accordance with the provisions of chapter. 40 CS 151.",
+  "current_as_of": "2026-05-07",
+  "section_count": 5,
+  "children": [
+    {
+      "path": "title_1.chapter_4.section_1_22",
+      "identifier": "1-22",
+      "display_name": "Section 1-22: Ceremony",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_4.section_1_23",
+      "identifier": "1-23",
+      "display_name": "Section 1-23: When affirmation may be used",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_4.section_1_24",
+      "identifier": "1-24",
+      "display_name": "Section 1-24: Who may administer oaths",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_4.section_1_24a",
+      "identifier": "1-24a",
+      "display_name": "Section 1-24a: Affiant may swear truth of document or other writing before proper officer, when",
+      "is_repealed": false,
+      "is_reserved": false
+    },
+    {
+      "path": "title_1.chapter_4.section_1_25",
+      "identifier": "1-25",
+      "display_name": "Section 1-25: Forms of oaths",
+      "is_repealed": false,
+      "is_reserved": false
+    }
+  ]
+}
