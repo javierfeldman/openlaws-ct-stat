@@ -5,34 +5,34 @@
   "display_name": "Chapter 9: Code of Ethics",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 4,
   "children": [
     {
       "path": "title_1.chapter_9.section_1_66",
       "identifier": "1-66",
-      "display_name": "Section 1-66: Transferred",
+      "display_name": "Sec. 1-66. Transferred",
       "is_repealed": false,
       "is_reserved": null
     },
     {
       "path": "title_1.chapter_9.section_1_67",
       "identifier": "1-67",
-      "display_name": "Section 1-67: General Assembly member not to act on legislation in which he has interest",
+      "display_name": "Sec. 1-67. General Assembly member not to act on legislation in which he has interest",
       "is_repealed": true,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_9.section_1_68",
       "identifier": "1-68",
-      "display_name": "Section 1-68: Transferred",
+      "display_name": "Sec. 1-68. Transferred",
       "is_repealed": false,
       "is_reserved": null
     },
     {
       "path": "title_1.chapter_9.section_1_69_1_78",
       "identifier": "1-69",
-      "display_name": "Section 1-69 through 1-78: Joint legislative ethics committee",
+      "display_name": "Sec. 1-69 through 1-78. Joint legislative ethics committee",
       "is_repealed": true,
       "is_reserved": false
     }

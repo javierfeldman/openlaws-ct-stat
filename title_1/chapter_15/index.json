@@ -5,167 +5,167 @@
   "display_name": "Chapter 15: Connecticut Uniform Electronic Transactions Act",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 23,
   "children": [
     {
       "path": "title_1.chapter_15.section_1_260_1_265",
       "identifier": "1-260",
-      "display_name": "Section 1-260 through 1-265: Definitions. Exemptions. Electronic records. Electronic signatures. Regulations. Reports",
+      "display_name": "Sec. 1-260 through 1-265. Definitions. Exemptions. Electronic records. Electronic signatures. Regulations. Reports",
       "is_repealed": true,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_266",
       "identifier": "1-266",
-      "display_name": "Section 1-266: Short title: Connecticut Uniform Electronic Transactions Act",
+      "display_name": "Sec. 1-266. Short title: Connecticut Uniform Electronic Transactions Act",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_267",
       "identifier": "1-267",
-      "display_name": "Section 1-267: Definitions",
+      "display_name": "Sec. 1-267. Definitions",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_268",
       "identifier": "1-268",
-      "display_name": "Section 1-268: Scope",
+      "display_name": "Sec. 1-268. Scope",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_269",
       "identifier": "1-269",
-      "display_name": "Section 1-269: Prospective application",
+      "display_name": "Sec. 1-269. Prospective application",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_270",
       "identifier": "1-270",
-      "display_name": "Section 1-270: Use of electronic records and electronic signatures. Variation by agreement",
+      "display_name": "Sec. 1-270. Use of electronic records and electronic signatures. Variation by agreement",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_271",
       "identifier": "1-271",
-      "display_name": "Section 1-271: Construction and application",
+      "display_name": "Sec. 1-271. Construction and application",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_272",
       "identifier": "1-272",
-      "display_name": "Section 1-272: Legal recognition of electronic records, electronic signatures and electronic contracts",
+      "display_name": "Sec. 1-272. Legal recognition of electronic records, electronic signatures and electronic contracts",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_273",
       "identifier": "1-273",
-      "display_name": "Section 1-273: Provision of information in writing. Presentation of records",
+      "display_name": "Sec. 1-273. Provision of information in writing. Presentation of records",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_274",
       "identifier": "1-274",
-      "display_name": "Section 1-274: Attribution and effect of electronic record and electronic signature",
+      "display_name": "Sec. 1-274. Attribution and effect of electronic record and electronic signature",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_275",
       "identifier": "1-275",
-      "display_name": "Section 1-275: Effect of change or error",
+      "display_name": "Sec. 1-275. Effect of change or error",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_276",
       "identifier": "1-276",
-      "display_name": "Section 1-276: Notarization and acknowledgment",
+      "display_name": "Sec. 1-276. Notarization and acknowledgment",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_277",
       "identifier": "1-277",
-      "display_name": "Section 1-277: Retention of electronic records; originals",
+      "display_name": "Sec. 1-277. Retention of electronic records; originals",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_278",
       "identifier": "1-278",
-      "display_name": "Section 1-278: Admissibility in evidence",
+      "display_name": "Sec. 1-278. Admissibility in evidence",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_279",
       "identifier": "1-279",
-      "display_name": "Section 1-279: Automated transaction",
+      "display_name": "Sec. 1-279. Automated transaction",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_280",
       "identifier": "1-280",
-      "display_name": "Section 1-280: Time and place of sending and receipt",
+      "display_name": "Sec. 1-280. Time and place of sending and receipt",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_281",
       "identifier": "1-281",
-      "display_name": "Section 1-281: Transferable records",
+      "display_name": "Sec. 1-281. Transferable records",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_282",
       "identifier": "1-282",
-      "display_name": "Section 1-282: Creation and retention of electronic records and conversion of written records by governmental agencies",
+      "display_name": "Sec. 1-282. Creation and retention of electronic records and conversion of written records by governmental agencies",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_283",
       "identifier": "1-283",
-      "display_name": "Section 1-283: Acceptance and distribution of electronic records by governmental agencies. Interoperability. Regulations",
+      "display_name": "Sec. 1-283. Acceptance and distribution of electronic records by governmental agencies. Interoperability. Regulations",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_284",
       "identifier": "1-284",
-      "display_name": "Section 1-284: Electronic record presumed not sent to or received by a consumer",
+      "display_name": "Sec. 1-284. Electronic record presumed not sent to or received by a consumer",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_285",
       "identifier": "1-285",
-      "display_name": "Section 1-285: Severability clause",
+      "display_name": "Sec. 1-285. Severability clause",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_286",
       "identifier": "1-286",
-      "display_name": "Section 1-286: Operation of Connecticut Uniform Electronic Transactions Act with respect to federal act",
+      "display_name": "Sec. 1-286. Operation of Connecticut Uniform Electronic Transactions Act with respect to federal act",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15.section_1_287_1_299",
       "identifier": "1-287",
-      "display_name": "Section 1-287 through 1-299: Reserved",
+      "display_name": "Sec. 1-287 through 1-299. Reserved",
       "is_repealed": false,
       "is_reserved": true
     }

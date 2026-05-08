@@ -2,7 +2,7 @@
   "path": "title_1.chapter_14.section_1_203_1_204",
   "identifier": "1-203",
   "name": "Reserved",
-  "display_name": "Section 1-203 through 1-204: Reserved",
+  "display_name": "Sec. 1-203 through 1-204. Reserved",
   "division_type": "section",
   "is_repealed": false,
   "is_reserved": true,
@@ -11,5 +11,5 @@
   "annotations": null,
   "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_14/section_1_203_1_204",
   "source_url": "https://www.cga.ct.gov/current/pub/chap_014.htm#secs_1_203_to_1_204",
-  "current_as_of": "2026-05-07"
+  "current_as_of": "2026-05-08"
 }

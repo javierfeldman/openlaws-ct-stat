@@ -5,20 +5,20 @@
   "display_name": "Chapter 5: Bonds",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 2,
   "children": [
     {
       "path": "title_1.chapter_5.section_1_26",
       "identifier": "1-26",
-      "display_name": "Section 1-26: Construction of bond requirement",
+      "display_name": "Sec. 1-26. Construction of bond requirement",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_5.section_1_27",
       "identifier": "1-27",
-      "display_name": "Section 1-27: Joint control of money and assets by principal and surety",
+      "display_name": "Sec. 1-27. Joint control of money and assets by principal and surety",
       "is_repealed": false,
       "is_reserved": false
     }

@@ -5,27 +5,27 @@
   "display_name": "Chapter 7: Statutory Short Form Power of Attorney",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 3,
   "children": [
     {
       "path": "title_1.chapter_7.section_1_42_1_54",
       "identifier": "1-42",
-      "display_name": "Section 1-42 through 1-54: Short title: Connecticut Statutory Short Form Power of Attorney Act. Form. Real estate transactions. Chattel and goods transactions. Bond, share and commodity transactions. Banking transactions. Business operating transactions. Insurance transactions. Estate transactions. Claims and litigation. Personal relationships and affairs. Benefits from military service. Records, reports and statements",
+      "display_name": "Sec. 1-42 through 1-54. Short title: Connecticut Statutory Short Form Power of Attorney Act. Form. Real estate transactions. Chattel and goods transactions. Bond, share and commodity transactions. Banking transactions. Business operating transactions. Insurance transactions. Estate transactions. Claims and litigation. Personal relationships and affairs. Benefits from military service. Records, reports and statements",
       "is_repealed": true,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_7.section_1_54a",
       "identifier": "1-54a",
-      "display_name": "Section 1-54a: Health care decisions",
+      "display_name": "Sec. 1-54a. Health care decisions",
       "is_repealed": true,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_7.section_1_55_1_56",
       "identifier": "1-55",
-      "display_name": "Section 1-55 through 1-56: General authority of agent. Additional provisions authorized in form",
+      "display_name": "Sec. 1-55 through 1-56. General authority of agent. Additional provisions authorized in form",
       "is_repealed": true,
       "is_reserved": false
     }

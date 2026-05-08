@@ -5,34 +5,34 @@
   "display_name": "Chapter 15a: Office of Governmental Accountability",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 4,
   "children": [
     {
       "path": "title_1.chapter_15a.section_1_300",
       "identifier": "1-300",
-      "display_name": "Section 1-300: Office of Governmental Accountability. Independent decision-making authority of council, commission, offices and boards",
+      "display_name": "Sec. 1-300. Office of Governmental Accountability. Independent decision-making authority of council, commission, offices and boards",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15a.section_1_301",
       "identifier": "1-301",
-      "display_name": "Section 1-301: Governmental Accountability Commission. Executive administrator",
+      "display_name": "Sec. 1-301. Governmental Accountability Commission. Executive administrator",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15a.section_1_302",
       "identifier": "1-302",
-      "display_name": "Section 1-302: Plan for Office of Governmental Accountability merger. Recommendations for further action",
+      "display_name": "Sec. 1-302. Plan for Office of Governmental Accountability merger. Recommendations for further action",
       "is_repealed": true,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_15a.section_1_303_1_329",
       "identifier": "1-303",
-      "display_name": "Section 1-303 through 1-329: Reserved",
+      "display_name": "Sec. 1-303 through 1-329. Reserved",
       "is_repealed": false,
       "is_reserved": true
     }

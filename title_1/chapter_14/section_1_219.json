@@ -2,7 +2,7 @@
   "path": "title_1.chapter_14.section_1_219",
   "identifier": "1-219",
   "name": "Veterans' military records",
-  "display_name": "Section 1-219: Veterans' military records",
+  "display_name": "Sec. 1-219. Veterans' military records",
   "division_type": "section",
   "is_repealed": false,
   "is_reserved": false,
@@ -11,5 +11,5 @@
   "annotations": "(P.A. 02-137, S. 1; P.A. 22-34, S. 24; P.A. 23-71, S. 2.)\nHistory: P.A. 22-34 made a technical change in Subsec. (d); P.A. 23-71 redefined “armed forces” in Subsec. (a)(1).",
   "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_14/section_1_219",
   "source_url": "https://www.cga.ct.gov/current/pub/chap_014.htm#sec_1-219",
-  "current_as_of": "2026-05-07"
+  "current_as_of": "2026-05-08"
 }

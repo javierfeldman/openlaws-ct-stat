@@ -2,7 +2,7 @@
   "path": "title_1.chapter_15e.section_1_500",
   "identifier": "1-500",
   "name": "Homeless Person's Bill of Rights",
-  "display_name": "Section 1-500: Homeless Person's Bill of Rights",
+  "display_name": "Sec. 1-500. Homeless Person's Bill of Rights",
   "division_type": "section",
   "is_repealed": false,
   "is_reserved": false,
@@ -11,5 +11,5 @@
   "annotations": "(P.A. 13-251, S. 1; P.A. 14-122, S. 63.)\nHistory: P.A. 14-122 made a technical change in Subsec. (a).",
   "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_15e/section_1_500",
   "source_url": "https://www.cga.ct.gov/current/pub/chap_015e.htm#sec_1-500",
-  "current_as_of": "2026-05-07"
+  "current_as_of": "2026-05-08"
 }
