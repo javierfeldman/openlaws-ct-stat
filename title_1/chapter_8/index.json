@@ -5,76 +5,76 @@
   "display_name": "Chapter 8: Uniform Recognition of Acknowledgments Act",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 10,
   "children": [
     {
       "path": "title_1.chapter_8.section_1_57",
       "identifier": "1-57",
-      "display_name": "Section 1-57: Definitions. Authorized officers",
+      "display_name": "Sec. 1-57. Definitions. Authorized officers",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_58",
       "identifier": "1-58",
-      "display_name": "Section 1-58: Proof of authority to perform notarial act",
+      "display_name": "Sec. 1-58. Proof of authority to perform notarial act",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_59",
       "identifier": "1-59",
-      "display_name": "Section 1-59: Certification by person taking acknowledgment",
+      "display_name": "Sec. 1-59. Certification by person taking acknowledgment",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_60",
       "identifier": "1-60",
-      "display_name": "Section 1-60: Form of certificate",
+      "display_name": "Sec. 1-60. Form of certificate",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_61",
       "identifier": "1-61",
-      "display_name": "Section 1-61: “Acknowledged before me” defined",
+      "display_name": "Sec. 1-61. “Acknowledged before me” defined",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_62",
       "identifier": "1-62",
-      "display_name": "Section 1-62: Statutory short forms of acknowledgment",
+      "display_name": "Sec. 1-62. Statutory short forms of acknowledgment",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_63",
       "identifier": "1-63",
-      "display_name": "Section 1-63: Prior acts unaffected. Method additional",
+      "display_name": "Sec. 1-63. Prior acts unaffected. Method additional",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_64",
       "identifier": "1-64",
-      "display_name": "Section 1-64: Uniform interpretation",
+      "display_name": "Sec. 1-64. Uniform interpretation",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_65",
       "identifier": "1-65",
-      "display_name": "Section 1-65: Short title: Uniform Recognition of Acknowledgments Act",
+      "display_name": "Sec. 1-65. Short title: Uniform Recognition of Acknowledgments Act",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_8.section_1_65a_1_65z",
       "identifier": "1-65a",
-      "display_name": "Section 1-65a through 1-65z: Reserved",
+      "display_name": "Sec. 1-65a through 1-65z. Reserved",
       "is_repealed": false,
       "is_reserved": true
     }

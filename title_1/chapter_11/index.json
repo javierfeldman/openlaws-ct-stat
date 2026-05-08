@@ -5,27 +5,27 @@
   "display_name": "Chapter 11: Unlawful Conduct with Respect to Legislative Action",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 3,
   "children": [
     {
       "path": "title_1.chapter_11.section_1_102",
       "identifier": "1-102",
-      "display_name": "Section 1-102: Unlawful employment of state officers or persons paid by the state to influence legislative action",
+      "display_name": "Sec. 1-102. Unlawful employment of state officers or persons paid by the state to influence legislative action",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_11.section_1_103",
       "identifier": "1-103",
-      "display_name": "Section 1-103: Threats to hinder legislation",
+      "display_name": "Sec. 1-103. Threats to hinder legislation",
       "is_repealed": false,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_11.section_1_104_1_109",
       "identifier": "1-104",
-      "display_name": "Section 1-104 through 1-109: Reserved",
+      "display_name": "Sec. 1-104 through 1-109. Reserved",
       "is_repealed": false,
       "is_reserved": true
     }

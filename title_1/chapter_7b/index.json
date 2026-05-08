@@ -5,20 +5,20 @@
   "display_name": "Chapter 7b: Springing Power of Attorney",
   "division_type": "chapter",
   "annotations": "Note: Readers should refer to the 2026 Supplement, revised to January 1, 2026, for updated versions of statutes amended, repealed or added during the 2025 legislative sessions.",
-  "current_as_of": "2026-05-07",
+  "current_as_of": "2026-05-08",
   "section_count": 2,
   "children": [
     {
       "path": "title_1.chapter_7b.section_1_56h_1_56k",
       "identifier": "1-56h",
-      "display_name": "Section 1-56h through 1-56k: Springing power of attorney; effective upon written affidavit re occurrence of specified contingency. Form of written affidavit re occurrence of specified contingency. Power of attorney to cease if conservator of estate is appointed. Probate court to resolve disputes re provisions concerning springing power of attorney",
+      "display_name": "Sec. 1-56h through 1-56k. Springing power of attorney; effective upon written affidavit re occurrence of specified contingency. Form of written affidavit re occurrence of specified contingency. Power of attorney to cease if conservator of estate is appointed. Probate court to resolve disputes re provisions concerning springing power of attorney",
       "is_repealed": true,
       "is_reserved": false
     },
     {
       "path": "title_1.chapter_7b.section_1_56l_1_56q",
       "identifier": "1-56l",
-      "display_name": "Section 1-56l through 1-56q: Reserved",
+      "display_name": "Sec. 1-56l through 1-56q. Reserved",
       "is_repealed": false,
       "is_reserved": true
     }

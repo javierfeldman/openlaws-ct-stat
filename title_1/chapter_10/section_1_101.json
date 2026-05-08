@@ -2,7 +2,7 @@
   "path": "title_1.chapter_10.section_1_101",
   "identifier": "1-101",
   "name": "Lobbyists to wear badges. Regulations",
-  "display_name": "Section 1-101: Lobbyists to wear badges. Regulations",
+  "display_name": "Sec. 1-101. Lobbyists to wear badges. Regulations",
   "division_type": "section",
   "is_repealed": false,
   "is_reserved": false,
@@ -11,5 +11,5 @@
   "annotations": "(P.A. 77-605, S. 17, 21; P.A. 84-546, S. 148, 173; P.A. 05-183, S. 26.)\nHistory: P.A. 84-546 made technical change; P.A. 05-183 replaced “commission” with “Citizen's Ethics Advisory Board”, effective July 1, 2005.",
   "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_10/section_1_101",
   "source_url": "https://www.cga.ct.gov/current/pub/chap_010.htm#sec_1-101",
-  "current_as_of": "2026-05-07"
+  "current_as_of": "2026-05-08"
 }

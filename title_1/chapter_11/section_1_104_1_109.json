@@ -2,7 +2,7 @@
   "path": "title_1.chapter_11.section_1_104_1_109",
   "identifier": "1-104",
   "name": "Reserved",
-  "display_name": "Section 1-104 through 1-109: Reserved",
+  "display_name": "Sec. 1-104 through 1-109. Reserved",
   "division_type": "section",
   "is_repealed": false,
   "is_reserved": true,
@@ -11,5 +11,5 @@
   "annotations": null,
   "openlaws_web_url": "https://static.openlaws.us/laws/ct/stat/title_1/chapter_11/section_1_104_1_109",
   "source_url": "https://www.cga.ct.gov/current/pub/chap_011.htm#secs_1_104_to_1_109",
-  "current_as_of": "2026-05-07"
+  "current_as_of": "2026-05-08"
 }
