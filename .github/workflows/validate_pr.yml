@@ -1,0 +1,161 @@
+name: Validate Data PR
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-schema:
+    name: Schema & content validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pydantic
+
+      - name: Get changed JSON files
+        id: changed
+        run: |
+          git fetch origin main --depth=1
+          echo "files=$(git diff --name-only origin/main...HEAD -- '*.json' | grep -v index.json | tr '\n' ' ')" >> $GITHUB_OUTPUT
+
+      - name: Validate changed section JSONs
+        if: steps.changed.outputs.files != ''
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          from pathlib import Path
+          from pydantic import BaseModel
+          from typing import Optional
+
+          class SectionData(BaseModel):
+              path: str
+              identifier: str
+              name: str
+              display_name: str
+              division_type: str
+              is_repealed: Optional[bool] = None
+              is_reserved: Optional[bool] = None
+              html_content: Optional[str] = None
+              plaintext_content: Optional[str] = None
+              annotations: Optional[str] = None
+              openlaws_web_url: str
+              source_url: str
+              current_as_of: str
+
+          files = "${{ steps.changed.outputs.files }}".split()
+          errors = []
+          for f in files:
+              p = Path(f)
+              if not p.exists() or p.name == 'index.json':
+                  continue
+              try:
+                  data = json.loads(p.read_text())
+                  row = SectionData(**data)
+                  # Content check: active sections must have html_content
+                  if not row.is_repealed and not row.is_reserved and not row.html_content:
+                      errors.append(f"{f}: active section missing html_content")
+                  # Path consistency check
+                  expected_filename = row.path.split(".")[-1] + ".json"
+                  if p.name != expected_filename:
+                      errors.append(f"{f}: filename {p.name!r} doesn't match path {row.path!r}")
+              except Exception as e:
+                  errors.append(f"{f}: {e}")
+
+          if errors:
+              print("❌ Validation errors:")
+              for e in errors:
+                  print(f"  • {e}")
+              sys.exit(1)
+          else:
+              print(f"✅ {len(files)} file(s) validated successfully")
+          EOF
+
+  ai-review:
+    name: AI diff summary
+    runs-on: ubuntu-latest
+    if: github.event.pull_request.additions > 0 || github.event.pull_request.deletions > 0
+    permissions:
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install anthropic
+
+      - name: Generate AI review comment
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'EOF'
+          import os, subprocess, json
+          import anthropic
+
+          # Get the diff of changed section files (exclude index files)
+          diff = subprocess.run(
+              ["git", "diff", "origin/main...HEAD", "--", "*/section_*.json"],
+              capture_output=True, text=True
+          ).stdout
+
+          if not diff.strip():
+              print("No section changes to review.")
+              exit(0)
+
+          # Truncate if very large
+          if len(diff) > 40000:
+              diff = diff[:40000] + "\n\n[... diff truncated ...]"
+
+          pr_title = os.environ.get("PR_TITLE", "")
+          client = anthropic.Anthropic()
+
+          response = client.messages.create(
+              model="claude-opus-4-6",
+              max_tokens=1024,
+              thinking={"type": "adaptive"},
+              messages=[{
+                  "role": "user",
+                  "content": f"""You are reviewing a pull request that updates legal statute data.
+
+          PR: {pr_title}
+
+          Git diff of changed sections (JSON format):
+          {diff}
+
+          Write a concise markdown comment (max 300 words) summarizing:
+          1. What legal content changed (which sections, what kind of changes)
+          2. Any notable additions, deletions, or substantive amendments
+          3. A brief assessment of whether the changes look correct/expected
+
+          Be specific about section identifiers and content. Do not include preamble like "I reviewed..."
+          Start directly with the summary."""
+              }]
+          )
+
+          comment_body = next(
+              b.text for b in response.content if hasattr(b, "text")
+          )
+          comment_body = f"### 🤖 AI Review\n\n{comment_body}\n\n---\n_Powered by Claude_"
+
+          # Post comment via gh CLI
+          pr = os.environ["PR_NUMBER"]
+          repo = os.environ["REPO"]
+          subprocess.run(
+              ["gh", "pr", "comment", pr, "--repo", repo, "--body", comment_body],
+              check=True
+          )
+          print("AI review comment posted.")
+          EOF
